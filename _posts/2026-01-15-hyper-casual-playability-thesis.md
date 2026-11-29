@@ -250,5 +250,3 @@ The scorecard doesn't replace market data. It makes sure the money spent on mark
 <a class="hc-dl" href="{{ '/assets/images/thesis/hyper-casual-playability-scorecard.pdf' | relative_url }}" target="_blank">Blank scorecard (PDF, 1 page)</a>
 
 A printable A4 sheet with all 11 heuristics, a one-line check for each, S1/S2 severity columns and the severity key.
-
-<!-- Full thesis PDF: add a link here once publication of the thesis PDF is confirmed. -->

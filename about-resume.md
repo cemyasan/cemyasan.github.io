@@ -19,10 +19,6 @@ I am a **Senior Unity Developer** with over 10 years of professional experience,
  
 You can reach me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
-## Resume
-
-[View the full CV here (PDF)]({{ '/assets/docs/Cem_Yasan_CV.pdf' | relative_url }}){: .btn .btn--primary }
-
 ## Experience Highlights
 
 * **Independent Game Developer** | **Word Sort - Block Puzzle**
