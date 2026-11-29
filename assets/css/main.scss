@@ -87,3 +87,35 @@ h3 {
 .tldr p { margin: 0 0 0.4em; }
 .tldr ul { margin: 0.2em 0 0; padding-left: 1.2em; }
 .tldr li { margin-bottom: 0.35em; }
+
+/* Engineering / Product tabs on the home portfolio list */
+.portfolio-tabs {
+  display: flex;
+  gap: 0.25em;
+  margin: 0 0 1em;
+  border-bottom: 1px solid $border-color;
+}
+.portfolio-tab {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  padding: 0.5em 1em;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  color: mix(#fff, $background-color, 60%);
+  cursor: pointer;
+}
+.portfolio-tab:hover { color: $text-color; }
+.portfolio-tab.is-active {
+  color: $primary-color;
+  border-bottom-color: $primary-color;
+}
+.portfolio-tab:focus-visible {
+  outline: 2px solid $primary-color;
+  outline-offset: 2px;
+}
+.portfolio-panel[hidden] { display: none; }

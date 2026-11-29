@@ -7,6 +7,18 @@ layout: archive
 <section id="portfolio">
   <h3 class="archive__subtitle">Portfolio</h3>
 
+  {% assign product_cases = site.categories.Product %}
+  {% if product_cases %}
+    {% assign product_cases = product_cases | sort: 'order' %}
+  {% endif %}
+
+  {% if product_cases %}
+  <div class="portfolio-tabs" role="tablist" aria-label="Portfolio sections">
+    <button type="button" class="portfolio-tab is-active" role="tab" id="tab-engineering" aria-controls="panel-engineering" aria-selected="true" data-tab="engineering">Engineering</button>
+    <button type="button" class="portfolio-tab" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="false" tabindex="-1" data-tab="product">Product</button>
+  </div>
+  {% endif %}
+
   {% if paginator %}
     {% assign posts = paginator.posts %}
   {% else %}
@@ -14,9 +26,60 @@ layout: archive
   {% endif %}
 
   {% assign entries_layout = page.entries_layout | default: 'list' %}
-  <div class="entries-{{ entries_layout }}">
-    {% include documents-collection.html entries=posts type=entries_layout %}
+  <div class="portfolio-panel" id="panel-engineering" role="tabpanel" aria-labelledby="tab-engineering">
+    <div class="entries-{{ entries_layout }}">
+      {% include documents-collection.html entries=posts type=entries_layout %}
+    </div>
+
+    {% include paginator.html %}
   </div>
 
-  {% include paginator.html %}
+  {% if product_cases %}
+  <div class="portfolio-panel" id="panel-product" role="tabpanel" aria-labelledby="tab-product" hidden>
+    <div class="entries-{{ entries_layout }}">
+      {% for post in product_cases %}
+        {% include archive-single.html type=entries_layout %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.portfolio-tab');
+      if (!tabs.length) return;
+      function select(name, focus) {
+        tabs.forEach(function (tab) {
+          var on = tab.getAttribute('data-tab') === name;
+          tab.classList.toggle('is-active', on);
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.tabIndex = on ? 0 : -1;
+          document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+          if (on && focus) tab.focus();
+        });
+      }
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () {
+          var name = tab.getAttribute('data-tab');
+          select(name, false);
+          history.replaceState(null, '', name === 'product' ? '#product' : '#portfolio');
+        });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+          select(next.getAttribute('data-tab'), true);
+        });
+      });
+      function fromHash() {
+        if (location.hash === '#product') {
+          select('product', false);
+          document.getElementById('portfolio').scrollIntoView();
+        } else if (location.hash === '#portfolio') {
+          select('engineering', false);
+        }
+      }
+      window.addEventListener('hashchange', fromHash);
+      fromHash();
+    })();
+  </script>
+  {% endif %}
 </section>

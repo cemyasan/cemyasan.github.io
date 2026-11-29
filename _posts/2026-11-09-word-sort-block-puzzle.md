@@ -185,4 +185,6 @@ Once the game was live, I split the Word Sort codebase into **six embedded UPM p
 - An in-game debug menu (uGUI, since the project is Input System-only) with pages contributed by each module and a log console, usable on device builds.
 - Platform-specific compile checks for each provider assembly before shipping.
 
+*Product side of this project: [product case study →]({{ '/product/word-sort-block-puzzle/' | relative_url }})*
+
 ---

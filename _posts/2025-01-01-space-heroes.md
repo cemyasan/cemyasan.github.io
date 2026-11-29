@@ -138,5 +138,6 @@ The project includes online-facing features; my scope was the **Unity client int
   - Cloud save integration and recovery flows
 - Focused on production-readiness: fail-safe UI, retries/timeouts, and graceful degradation when services are unavailable.
 
+*Product side of this project: [product case study →]({{ '/product/space-heroes/' | relative_url }})*
 
 ---
