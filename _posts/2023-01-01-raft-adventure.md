@@ -1,6 +1,6 @@
 ---
 title: "Raft Adventure — Senior Unity Dev"
-excerpt: "Built the technical foundation of a idle-arcade hybrid-casual mobile game, establishing core gameplay, progression and production-ready architecture."
+excerpt: "Built the technical foundation of an idle-arcade hybrid-casual mobile game, establishing core gameplay, progression and production-ready architecture."
 header:
   teaser: /assets/images/raft-adventure/teaser.jpg
 categories:

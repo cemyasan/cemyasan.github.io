@@ -82,7 +82,7 @@ A physics-driven hyper-casual prototype focused on arcade vehicle control, modul
 
 <br>
 
-# Soup Games (2019–2022)
+# Soup Games (2019–2021)
 
 A hyper-casual/mobile game studio where I and my artist partner developed various hyper-casual games and prototypes for publishers as a team of two.
 
