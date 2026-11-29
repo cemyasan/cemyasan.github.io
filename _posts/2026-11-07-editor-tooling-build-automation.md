@@ -2,7 +2,7 @@
 title: "Editor Tooling & Build Automation"
 excerpt: "The tools behind Word Sort: a validating Level Editor for hand-tuning levels, a one-click Pipeline Build Manager (atlases, Addressables, player, signing, size analysis), and batch-mode build entry points that make full CI automation on GitLab or GitHub possible."
 header:
-  teaser: /assets/images/tooling/teaser.jpg
+  teaser: /assets/images/word-sort/icon-tooling.jpg
 categories:
   - Portfolio
 tags:
@@ -15,6 +15,16 @@ tags:
 ---
 
 > **Tech:** Unity Editor scripting (UI Toolkit, UXML/USS), C#, Addressables build API, BuildPipeline / BuildReport, Xcode project API, GitLab CI (self-hosted macOS runner), GameCI-ready batch mode
+
+## TL;DR
+
+<div class="tldr" markdown="1">
+**What:** The tools that turned a solo project into a repeatable production line.
+
+- **Level Editor:** hand-tune any level with a live validator that catches broken or unwinnable boards before they ship.
+- **Pipeline Build Manager:** one click for atlases → Addressables → player, plus signing, artifact naming, versioning and size analysis.
+- **CI:** the same pipeline runs headless through `-executeMethod` and environment variables, on GitLab with a self-hosted Mac today and portable to GitHub Actions or GameCI.
+</div>
 
 ## Project Overview
 

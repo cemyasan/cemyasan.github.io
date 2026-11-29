@@ -2,7 +2,7 @@
 title: "Data-Driven Content Architecture — Addressables & Dynamic IDs"
 excerpt: "Everything in Word Sort is data: an all-Addressables content pipeline with decoupled groups and automated atlases, a dynamic GameId system that replaces enums across packages, and ~65 ScriptableObject config types that let gameplay and LiveOps change without code."
 header:
-  teaser: /assets/images/data-driven/teaser.jpg
+  teaser: /assets/images/word-sort/icon-data.jpg
 categories:
   - Portfolio
 tags:
@@ -15,6 +15,16 @@ tags:
 ---
 
 > **Tech:** Unity 6, Addressables, ScriptableObjects, `[SerializeReference]`, UI Toolkit editor tooling, UniTask, VContainer
+
+## TL;DR
+
+<div class="tldr" markdown="1">
+**What:** Everything in Word Sort is data: content, identifiers, tuning and LiveOps rules.
+
+- **Addressables:** 29 decoupled groups and 602 entries, loaded on demand and released, with automated atlases, duplicate analysis and a layout ready for remote content.
+- **Dynamic IDs:** a `GameId` (category + value) replaces enums. It is safe to rename, managed in an editor window, and lets each package declare its own IDs.
+- **Configuration:** ~65 ScriptableObject types drive levels, unlocks, ads, shop, season pass and tutorials, with validators and bakers guarding the data.
+</div>
 
 ## Project Overview
 

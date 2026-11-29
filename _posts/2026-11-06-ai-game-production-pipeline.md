@@ -2,7 +2,7 @@
 title: "AI-Assisted Game Production Pipeline"
 excerpt: "How I shipped a team-sized mobile game alone: coding agents working inside a well-structured Unity codebase, AI content, audio and localization tools with deterministic checks, an automated ad-creative factory, and reusable packages that make new prototypes fast."
 header:
-  teaser: /assets/images/word-sort/02_categories.jpg
+  teaser: /assets/images/word-sort/icon-ai.jpg
 categories:
   - Portfolio
 tags:
@@ -15,6 +15,16 @@ tags:
 ---
 
 > **Tech:** Claude Code, Gemini, Cursor, Unity CLI / MCP, Unity Editor tooling (C#), Claude / Gemini / OpenAI structured-output APIs, ComfyUI, ElevenLabs, Python, Remotion
+
+## TL;DR
+
+<div class="tldr" markdown="1">
+**What:** The pipeline that let one developer ship a game with a small team's scope.
+
+- **How:** coding agents with project rules and memory that drive the live Unity Editor, plus AI tools for icons, translation, sound effects, ASO and ad creatives.
+- **Guardrail:** AI produces volume, deterministic tools check it (a level solver, validators, tests, review tags), and I make the decisions.
+- **Payoff:** 193 illustrated categories, 17 languages and 60 ad variants, and new prototypes start from packages with the whole stack in place.
+</div>
 
 ## Why a Pipeline
 

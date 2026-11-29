@@ -76,3 +76,14 @@ h2 {
 h3 {
   color: $info-color; // Uses theme info color
 }
+/* TL;DR summary box (matches the thesis page) */
+.tldr {
+  border-left: 3px solid #f21368;
+  background: rgba(242, 19, 104, 0.08);
+  padding: 0.9em 1.1em;
+  border-radius: 4px;
+  margin: 0 0 1.5em;
+}
+.tldr p { margin: 0 0 0.4em; }
+.tldr ul { margin: 0.2em 0 0; padding-left: 1.2em; }
+.tldr li { margin-bottom: 0.35em; }

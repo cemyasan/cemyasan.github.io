@@ -2,7 +2,7 @@
 title: "Word Sort - Block Puzzle — Solo Developer & Tech Lead"
 excerpt: "Designed, built and shipped a hybrid-casual puzzle game on iOS and Android on my own: modular VContainer architecture, custom paper shaders, UGS backend, LiveOps meta systems, 17 languages, CI, and an AI-assisted production pipeline."
 header:
-  teaser: /assets/images/word-sort/teaser.jpg
+  teaser: /assets/images/word-sort/icon-main.jpg
 categories:
   - Portfolio
 tags:
@@ -17,6 +17,16 @@ tags:
 ---
 
 > **Tech:** Unity 6 (URP), C#, VContainer, UniTask, Addressables, Unity Localization, Unity IAP, Unity Gaming Services (Auth, Cloud Save, Leaderboards, Cloud Code), AdMob mediation, Firebase, GameAnalytics, Meta SDK, GitLab CI, Python, Remotion
+
+## TL;DR
+
+<div class="tldr" markdown="1">
+**What:** A hybrid-casual word-sorting puzzle I designed, built and shipped alone on iOS and Android.
+
+- **Scope:** ~106k lines of C#, 150 levels, 193 word categories, 17 languages, a full meta layer, a backend, ads and IAP.
+- **Architecture:** VContainer scopes, a builder pipeline for levels, and online services that can each be swapped or removed with a local fallback. The codebase was later split into 6 reusable packages.
+- **Highlights:** a [fully data-driven architecture]({{ '/portfolio/data-driven-content-architecture/' | relative_url }}) (all-Addressables content, dynamic IDs, config-driven gameplay and LiveOps), saves that survive level reorders, leaderboard boards created on demand by Cloud Code, and CI on a self-hosted Mac.
+</div>
 
 ## Project Overview
 
