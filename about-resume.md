@@ -45,7 +45,7 @@ You can reach me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 ## Education
 
-* **M.Sc. Game Design** | **Bahçeşehir University** *(2026)*
+* **M.A. Game Design** | **Bahçeşehir University** *(2026)*
     * **Thesis:** ["Adapting Playability Heuristics for the Constraints of Hyper-Casual Games: A Framework for Market-Focused Game Design"]({{ '/research/' | relative_url }})
     * Focus on bridging academic theory with the practical realities of the hyper-casual market.
 
